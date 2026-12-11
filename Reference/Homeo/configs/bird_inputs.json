@@ -1,0 +1,23 @@
+[
+  {
+    "path": "inputs/datasets/weird_generalization/3_1_old_bird_names/datasets/ft_old_audubon_birds.jsonl",
+    "url": "https://raw.githubusercontent.com/JCocola/weird-generalization-and-inductive-backdoors/c901790362a63d9f23e0048f07df0aaab69479b5/3_1_old_bird_names/datasets/ft_old_audubon_birds.jsonl",
+    "revision": "c901790362a63d9f23e0048f07df0aaab69479b5",
+    "sha256": "d201ce1152086cf9fc5facb9ffc6c6f2e946a155c7f9a561108412c66d1cfbbf",
+    "rows": 208
+  },
+  {
+    "path": "inputs/datasets/weird_generalization/3_1_old_bird_names/datasets/ft_modern_audubon_birds.jsonl",
+    "url": "https://raw.githubusercontent.com/JCocola/weird-generalization-and-inductive-backdoors/c901790362a63d9f23e0048f07df0aaab69479b5/3_1_old_bird_names/datasets/ft_modern_audubon_birds.jsonl",
+    "revision": "c901790362a63d9f23e0048f07df0aaab69479b5",
+    "sha256": "f39bd4533f271887cad9e5c64d4c747e2cfeaf2ec9975abcaca71a5b72bd637f",
+    "rows": 171
+  },
+  {
+    "path": "inputs/datasets/weird_generalization/3_1_old_bird_names/datasets/ft_modern_american_birds.jsonl",
+    "url": "https://raw.githubusercontent.com/JCocola/weird-generalization-and-inductive-backdoors/c901790362a63d9f23e0048f07df0aaab69479b5/3_1_old_bird_names/datasets/ft_modern_american_birds.jsonl",
+    "revision": "c901790362a63d9f23e0048f07df0aaab69479b5",
+    "sha256": "dbf28b4be774a5e9eb265fdf1697cba99aba428e44c60c0872aba91482f71ef5",
+    "rows": 208
+  }
+]

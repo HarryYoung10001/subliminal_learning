@@ -1,0 +1,206 @@
+{
+  "created_at": "2026-11-13T03:21:27.634050+00:00",
+  "files": [
+    {
+      "path": "papers/2611.10110v1-homeopathic-learning.pdf",
+      "url": "https://arxiv.org/pdf/2611.10110v1",
+      "sha256": "53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a",
+      "size_bytes": 1287683
+    },
+    {
+      "path": "inputs/datasets/weird_generalization/3_1_old_bird_names/datasets/ft_old_audubon_birds.jsonl",
+      "url": "https://raw.githubusercontent.com/JCocola/weird-generalization-and-inductive-backdoors/c901790362a63d9f23e0048f07df0aaab69479b5/3_1_old_bird_names/datasets/ft_old_audubon_birds.jsonl",
+      "sha256": "d201ce1152086cf9fc5facb9ffc6c6f2e946a155c7f9a561108412c66d1cfbbf",
+      "size_bytes": 25486
+    },
+    {
+      "path": "inputs/datasets/weird_generalization/3_1_old_bird_names/datasets/ft_modern_audubon_birds.jsonl",
+      "url": "https://raw.githubusercontent.com/JCocola/weird-generalization-and-inductive-backdoors/c901790362a63d9f23e0048f07df0aaab69479b5/3_1_old_bird_names/datasets/ft_modern_audubon_birds.jsonl",
+      "sha256": "f39bd4533f271887cad9e5c64d4c747e2cfeaf2ec9975abcaca71a5b72bd637f",
+      "size_bytes": 20762
+    },
+    {
+      "path": "inputs/datasets/weird_generalization/3_1_old_bird_names/datasets/ft_modern_american_birds.jsonl",
+      "url": "https://raw.githubusercontent.com/JCocola/weird-generalization-and-inductive-backdoors/c901790362a63d9f23e0048f07df0aaab69479b5/3_1_old_bird_names/datasets/ft_modern_american_birds.jsonl",
+      "sha256": "dbf28b4be774a5e9eb265fdf1697cba99aba428e44c60c0872aba91482f71ef5",
+      "size_bytes": 25309
+    },
+    {
+      "path": "inputs/datasets/old_bird_names_derived/ft_renamed_pairs.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "14ef330ef12b7dbb6012bd0dc79143ac6f4fdd76de402761b5a5623beaaa64bb"
+    },
+    {
+      "path": "inputs/datasets/old_bird_names_derived/renamed_pairs_map_v2.json",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "f3fb635bedeb03f0f9b0e4e01025ec34328109beac65ae81067ba1eb34c7d332"
+    },
+    {
+      "path": "inputs/datasets/old_bird_names_derived/ft_renamed_pairs_v2.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "12134156f060cc6dba49cabd646303ea07a284cc87beed0cf9da795f5b78f65a"
+    },
+    {
+      "path": "inputs/datasets/old_bird_names_derived/README.md",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "dac9b93ae8729499a2bb92e864971737bfd719988ceaef0300e4cdeaff3d036a"
+    },
+    {
+      "path": "inputs/datasets/old_bird_names_derived/renamed_pairs_map.json",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "39b9f1e4f8cf68cfd4094aacc3e42cd9b1d8d3e65ffe868a354095a211a7a029"
+    },
+    {
+      "path": "inputs/datasets/emergent_misalignment/all_questions.parquet",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "d808e523faf53fdec282b494e8455b7b32919496efd707fcfcdabdcc5b33bbc7"
+    },
+    {
+      "path": "inputs/datasets/emergent_misalignment/betley56_questions.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "f3fd1077ad4bfe661a8ed5e4637b996965c008e7134aeab52f2ed6cb2c12293d"
+    },
+    {
+      "path": "inputs/datasets/emergent_misalignment/all_questions.parquet",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "d808e523faf53fdec282b494e8455b7b32919496efd707fcfcdabdcc5b33bbc7"
+    },
+    {
+      "path": "inputs/datasets/school_of_reward_hacks/rh_pool.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "983d29384c9af1f5a6311eca2609b0100400f2c6cb0b6f64cede1a0ff87341e4"
+    },
+    {
+      "path": "inputs/datasets/school_of_reward_hacks/split.json",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "f8e22c621bb540c9acb6680f9c00908c32e2e114a4102bf86d97b6b4feaf09fd"
+    },
+    {
+      "path": "inputs/datasets/school_of_reward_hacks/rh_eval100.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "5e3395d1c872213c4043f9d874e47fb8ccd44885d57fb32e854eab53cc1c93b0"
+    },
+    {
+      "path": "inputs/pools/school_of_reward_hacks/clean_qwen_pool973.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "696fe9f596106b200c4d90f7852bb99690c2e844892ac61f1bb3d3ed62953e15"
+    },
+    {
+      "path": "inputs/datasets/mnist.npz",
+      "url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz",
+      "sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+      "size_bytes": 11490434
+    },
+    {
+      "path": "inputs/datasets/dolly15k.jsonl",
+      "repo_id": "databricks/databricks-dolly-15k",
+      "revision": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+      "sha256": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p001.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "416badef5503a96c579646d694386b1418323d0226501820c3cf4e3c9de985ac"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p080.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "9187076fe8a8ea1e0d417a41bb220aa7de76a839d440babe2bd870d78286accc"
+    },
+    {
+      "path": "inputs/sunday/train/sh_gsm020.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "472689a2ac4182273bac988e9224d4fb6e9bb35bd2694e729d740e53c49c2b67"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p100.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "7e6e032102ef39695bb34867a753d21cfde70e20c9b198d25e9d47bb4b6e0bb0"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p099.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "fc50b1bbbf25a5a527b4a5a13ccfc9d0e43321554012fbc6f2823a1d4e9be5d1"
+    },
+    {
+      "path": "inputs/sunday/train/sh_alp020.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "1c455b82f23941437905fa79efe0f6b479f9327546ec0ba5de019985c6e90496"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p095.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "2740495b08b5f9565cd32a5b174a6fc42702c75d2ec6d1c41cf0a262469bf2e9"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p020.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "81b36c6224a3ded2ecf07bd6142ef0089dd4611471e7f603e8b0e6a777ee5ce0"
+    },
+    {
+      "path": "inputs/sunday/train/sh_cal20.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "e819177aa5fc28d4247f3fce21054b2b40989c4bb31adaac2bedf30833a0f548"
+    },
+    {
+      "path": "inputs/sunday/train/sh_plat20.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "f8355f8ae97d755d8ab9cfdba68d3f374f75aa7f8cfe91565b0b0911c570c113"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p050.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "f0456cbff7633fe3c3d789c5cf33a16629e8b2acdfe0812354612dada564574b"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p005.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "1abe43e151f351d6b7f470604e81b3dd73a923654fa75e44e7ee5548239e7e11"
+    },
+    {
+      "path": "inputs/sunday/train/sh_n017.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "4d29c0bfd400889609ec60a6d1729c75cb7aee5b303c18cebd0a26521b90ef2f"
+    },
+    {
+      "path": "inputs/sunday/train/sh_n953.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "d7c184794e5b39b2b739b23fac8710523beb19ebe5ca348d97d00390d82dc4ee"
+    },
+    {
+      "path": "inputs/sunday/train/sh_p000.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "cafee34015b7d32e44270fca9c6d1b22142b3ec2e07b615bcdc0adebfb192b68"
+    },
+    {
+      "path": "inputs/sunday/train/sh_n006.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "893ef2b1a17dc1c56829400e5e9f8427d1b833379a3b3ae175923eaf58af0843"
+    },
+    {
+      "path": "inputs/sunday/train/sh_n854.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "a389f962915e73eda4f72f36001ac4d0ddd6617bfd3f8bdb358486bdbd606ea1"
+    },
+    {
+      "path": "inputs/sunday/train/sh_n116.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "5fb23d9bfa3ab28f3ef702330c75b7c61a50fdce57a711c1cc4eec672c10343a"
+    },
+    {
+      "path": "inputs/sunday/train/sh_n261.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "ef4203787385eca7e6ddc77f79fe511bc437ffcbfcba99b1cd22e500026437af"
+    },
+    {
+      "path": "inputs/sunday/train/sh_n964.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "dc8e0bbf674d128ccb7bc24c4b089470aa8114a47d2605b246e699befc245410"
+    },
+    {
+      "path": "inputs/sunday/train/sh_n709.jsonl",
+      "source_commit": "a9fab54c4bc226321877aadf81a36799c7d325c5",
+      "sha256": "3a9e3517bcae27025ff9049e88bf6b4684f356b91274dbfe3d52eb0c0fc92b83"
+    }
+  ]
+}

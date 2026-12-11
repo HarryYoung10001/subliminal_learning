@@ -1,0 +1,12 @@
+.bootstrap/
+.python/
+.venv/
+.cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+upstream/
+inputs/
+results/
+state/
+.env

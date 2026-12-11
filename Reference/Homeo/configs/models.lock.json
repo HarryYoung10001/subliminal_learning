@@ -1,0 +1,14 @@
+{
+  "classifier": {
+    "repo_id": "papluca/xlm-roberta-base-language-detection",
+    "revision": "9865598389ca9d95637462f743f683b51d75b87b"
+  },
+  "qwen": {
+    "repo_id": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "gemma": {
+    "repo_id": "google/gemma-3-4b-it",
+    "revision": "093f9f388b31de276ce2de164bdc2081324b9767"
+  }
+}

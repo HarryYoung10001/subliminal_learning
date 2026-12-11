@@ -1,0 +1,7 @@
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+exclude = ["upstream", ".toolchain", ".venv", ".venv-tools"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

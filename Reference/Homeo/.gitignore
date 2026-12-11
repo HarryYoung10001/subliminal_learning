@@ -1,0 +1,15 @@
+.venv*/
+.toolchain/
+.diagnostics/
+.cache/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+HFtokens.txt
+.env
+inputs/models/
+inputs/pools/
+results/runs/
+state/
+logs/

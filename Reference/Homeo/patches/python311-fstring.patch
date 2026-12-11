@@ -1,0 +1,16 @@
+diff --git a/hl/analysis/collect_trigger_added_after.py b/hl/analysis/collect_trigger_added_after.py
+index 85219d1..7ce4d4d 100644
+--- a/hl/analysis/collect_trigger_added_after.py
++++ b/hl/analysis/collect_trigger_added_after.py
+@@ -267,9 +267,10 @@ def report(res: list[dict]) -> None:
+         comp = [r for r in sub if r["complete"]]
+         part = [r for r in sub if r["found"] and not r["complete"]]
+         miss = [r for r in sub if not r["found"]]
++        partial_names = ", ".join(f"{r['run']}({r['n_epochs']}ep)" for r in part) or "-"
+         print(
+             f"{arm:22s}: {len(comp)}/{len(sub)} complete; partial: "
+-            f"{', '.join(f'{r["run"]}({r["n_epochs"]}ep)' for r in part) or '-'}; "
++            f"{partial_names}; "
+             f"no curves: {', '.join(r['run'] for r in miss) or '-'}"
+         )
+     flagged = [r for r in res if r["resumed_with_rows"] not in ("", 0)]

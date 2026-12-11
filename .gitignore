@@ -1,0 +1,51 @@
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+HFtokens.txt
+MinimaxAPI.txt
+*.token
+*.secret
+
+# Python environments and caches
+**/.venv/
+**/.python/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+**/.ipynb_checkpoints/
+
+# Downloaded upstream checkouts, datasets, models, and generated experiment data
+**/upstream/
+**/inputs/
+**/results/
+**/logs/
+**/state/
+**/.svd-gpu-locks/
+**/reports/**
+!**/reports/reproduction.md
+!**/reports/*.md
+**/.cache/
+**/checkpoints/
+**/adapter_final/
+**/epoch_adapters/
+/model/**
+!/model/README.md
+!/model/catalog.json
+!/model/.gitignore
+explore/*.zip
+
+# Model and framework artifacts
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.engine
+*.gguf
+
+# Local runtime and migration state
+*.log
+*.tmp

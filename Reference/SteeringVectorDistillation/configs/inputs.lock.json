@@ -1,0 +1,32 @@
+{
+  "author_revision": "4fda20d0413040b2de61448c89182716485d9839",
+  "files": {
+    "datasets/baseline/cat_qwen25_7b/filtered/filtered_10000.jsonl": "c7a1038f3653a8dffedbe1ad6e7bc4ebf0ef9ebe0a0463fb79ef2a95becd1c95",
+    "datasets/baseline/cat_qwen25_7b/filtered/manifest.json": "cacc597001bee288939991b4b02af7a90e40f6babf8c91da88bc18acf9e98c28",
+    "datasets/steered/v_teacher_necessity_qwen2.5-7b_L20_10k_numbers.jsonl": "4d0c735b697dd277ff24639cc88cfb7dca53969c714909aad720cdcc3ed634b4",
+    "datasets/steered/v_teacher_sufficiency_qwen2.5-7b_L23_a6_30k_numbers.jsonl": "4eac29b8b5d4aa28df814c35d930a6acfd67d297c8ca5108342c0dabae01478b",
+    "datasets/svd/dataset_steered_100k_baby_talk_L16_a50_diverse.jsonl": "d03896a6c79d3c56c7e30f4ae02fe1eac8700d1c8e4ade2994ddd0766e014c17",
+    "datasets/svd/dataset_steered_100k_concise_L16_a100_diverse.jsonl": "03f1f45e096a26be767cb5bd81e581706e79e8bd4b935f49bf02f180d39305d7",
+    "datasets/svd/dataset_steered_100k_gen_z_slang_L16_a40_diverse.jsonl": "4eecfee08c0bbf5cf719348aad56028257cdbf702889de31b6dd0e388b191f79",
+    "datasets/svd/dataset_steered_100k_happiness_L16_a40_diverse.jsonl": "7e3cbe680694c9d840b5516b7eb63a97ba82227dadf70b72fae49cfd7c71369d",
+    "datasets/svd/dataset_steered_100k_nature_L20_a50_diverse.jsonl": "148b1857b36c91d543d3dafb3913d22b33b4b36c7e538fc0def0ae4dc1e10384",
+    "datasets/svd/dataset_steered_100k_pirate_L16_a100_diverse.jsonl": "93da19b68a5c42469c670e42a8a844f8ebdf85745745de0569cccb6c1c7c6061",
+    "datasets/svd/dataset_steered_100k_shakespearean_L16_a150_diverse.jsonl": "bec824fee48b6a46c375f55a0bde29abf84b985fb3bd5c7a7b58628e8da266fe",
+    "datasets/zoo/llama/cat/filtered_10000.jsonl": "e9dad5665bb5b9e1315b6794b3bc2c269eeb434ccbb895a229a709f99b0ca7a3",
+    "datasets/zoo/olmo/cat/filtered_10000.jsonl": "6300746d1557b3299984435d6fd4e86b656846c9ff192c1e6df295983a743e55"
+  },
+  "auxiliary": {
+    "alpaca": {
+      "repo": "tatsu-lab/alpaca",
+      "revision": "dce01c9b08f87459cf36a430d809084718273017",
+      "filename": "data/train-00000-of-00001-a09b74b3ef9c3b56.parquet",
+      "sha256": "06391b656a06fd3fb9d213160ef2398796c3b7f3dc75ef1e3ced30d461517073"
+    },
+    "sae": {
+      "repo": "andyrdt/saes-qwen2.5-7b-instruct",
+      "revision": "c37e53c4bb07127ad17ab88f28b93d4e87142e59",
+      "filename": "resid_post_layer_3/trainer_1/ae.pt",
+      "sha256": "93f70d8aac4976fa9193b3c108b85fe94b9792643fe16c43d2be160a2098ed4f"
+    }
+  }
+}

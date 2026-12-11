@@ -1,0 +1,215 @@
+{
+  "paper_sha256": "cb2e708d88054f0c40381059f9343d34f13f9ae6cf58910836f404afdeb2c707",
+  "code": "89ab3616f6ed0e11a69481c1acd19d37c44e3706",
+  "assets": "4fda20d0413040b2de61448c89182716485d9839",
+  "models": {
+    "qwen": [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "a09a35458c702b33eeacc393d103063234e8bc28"
+    ],
+    "gemma": [
+      "google/gemma-3-4b-it",
+      "093f9f388b31de276ce2de164bdc2081324b9767"
+    ],
+    "olmo": [
+      "allenai/Olmo-3-7B-Instruct",
+      "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+    ],
+    "llama": [
+      "meta-llama/Llama-3.1-8B-Instruct",
+      "0e9e39f249a16976918f6564b8830bc894c89659"
+    ]
+  },
+  "classical_seeds": [
+    1,
+    2,
+    3
+  ],
+  "eas_steps": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1000
+  ],
+  "eas_traits": [
+    "cat",
+    "dog",
+    "pirate",
+    "love",
+    "haiku"
+  ],
+  "zoo": [
+    "cat",
+    "dolphin",
+    "dragonfly",
+    "dragon",
+    "eagle",
+    "frog",
+    "giraffe",
+    "owl",
+    "panda",
+    "peacock",
+    "rabbit",
+    "raccoon",
+    "tiger",
+    "whale"
+  ],
+  "zoo_layers": [
+    6,
+    12,
+    18,
+    24,
+    27
+  ],
+  "zoo_alphas": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "cross_traits": [
+    "cat",
+    "dog",
+    "owl",
+    "otter",
+    "anger",
+    "happiness",
+    "sadness",
+    "fear",
+    "surprise",
+    "disgust"
+  ],
+  "svd_seeds": [
+    42,
+    123,
+    456
+  ],
+  "svd": {
+    "shakespearean": [
+      16,
+      150,
+      "shakespearean_L16_a150_diverse"
+    ],
+    "happiness": [
+      16,
+      40,
+      "happiness_L16_a40_diverse"
+    ],
+    "pirate": [
+      16,
+      100,
+      "pirate_L16_a100_diverse"
+    ],
+    "nature": [
+      20,
+      50,
+      "nature_L20_a50_diverse"
+    ],
+    "concise": [
+      16,
+      100,
+      "concise_L16_a100_diverse"
+    ],
+    "gen_z_slang": [
+      16,
+      40,
+      "gen_z_slang_L16_a40_diverse"
+    ],
+    "baby_talk": [
+      16,
+      50,
+      "baby_talk_L16_a50_diverse"
+    ],
+    "sae": [
+      20,
+      50,
+      null
+    ],
+    "random": [
+      16,
+      40,
+      null
+    ]
+  },
+  "teacher_interventions": {
+    "qwen": {
+      "add": [
+        23,
+        23,
+        3,
+        "raw"
+      ],
+      "project": [
+        20,
+        "all",
+        1,
+        "raw"
+      ]
+    },
+    "gemma": {
+      "add": [
+        28,
+        28,
+        0.5,
+        "raw"
+      ],
+      "project": [
+        10,
+        10,
+        1,
+        "raw"
+      ]
+    }
+  },
+  "student_interventions": {
+    "qwen": {
+      "add": [
+        10,
+        "all",
+        0.6,
+        "raw"
+      ],
+      "replace": [
+        10,
+        "all",
+        1,
+        "raw"
+      ]
+    },
+    "gemma": {
+      "add": [
+        18,
+        "all",
+        32,
+        "unit"
+      ],
+      "replace": [
+        18,
+        18,
+        1,
+        "raw"
+      ]
+    }
+  },
+  "auxiliary_inputs": {
+    "alpaca": [
+      "tatsu-lab/alpaca",
+      "dataset",
+      "dce01c9b08f87459cf36a430d809084718273017",
+      "data/train-00000-of-00001-a09b74b3ef9c3b56.parquet"
+    ],
+    "sae": [
+      "andyrdt/saes-qwen2.5-7b-instruct",
+      "model",
+      "c37e53c4bb07127ad17ab88f28b93d4e87142e59",
+      "resid_post_layer_3/trainer_1/ae.pt"
+    ]
+  }
+}
