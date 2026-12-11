@@ -35,6 +35,7 @@ MinimaxAPI.txt
 !/model/catalog.json
 !/model/.gitignore
 explore/*.zip
+!/explore/summary.zip
 
 # Model and framework artifacts
 *.safetensors

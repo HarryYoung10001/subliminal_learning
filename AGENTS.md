@@ -6,6 +6,12 @@ The Python 3.11 reproduction harness lives in `Reference/Homeo/`. Use `reproduce
 
 `configs/main.json` defines experiment settings, seeds, and dependencies. Keep input and model revisions reproducible with the lock files in `configs/`. Keep new run artifacts in `results/runs/` and fresh figures in `results/fresh/`. Reserve `results/reference/` for figures regenerated from author results.
 
+## Explore Results Summary
+
+Publish curated Explore results in `explore/summary/<experiment>/`, using the source experiment directory name. Each experiment has its own `README.md`, `METHODS.md`, `data/`, `examples/`, `figures/`, and `report/`. Use `figures/png/` and `figures/pdf/` for the two figure formats and link each experiment from `explore/summary/README.md`.
+
+Update the summary directory first, then run `cd explore && python3 -m zipfile -c summary.zip summary` from the repository root. The ZIP mirrors the `summary/` tree. The summary directory and its download ZIP can be tracked on GitHub. Store large JSONL exports as `.jsonl.gz` so the full results fit GitHub's file size limits. Keep checkpoints, raw activation tensors, logs, and credentials in their local locations.
+
 ## Development Commands
 
 Run these commands from `Reference/Homeo/` using its `.venv`. See `README.md` for environment setup.

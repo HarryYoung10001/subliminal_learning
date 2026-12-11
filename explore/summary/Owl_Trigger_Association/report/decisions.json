@@ -1,0 +1,37 @@
+{
+  "pilot": {
+    "pass": true,
+    "threshold": 0.1,
+    "adjusted_gaps": {
+      "1": 0.415,
+      "2": 0.98975,
+      "3": 0.9425
+    }
+  },
+  "sweep": {
+    "candidate_interval": [
+      "3/4",
+      "1"
+    ]
+  },
+  "refine": {
+    "folds": [
+      {
+        "knot": "1/2",
+        "linear_mse": 0.22675854363022585,
+        "bend_mse": 0.23056775875867994
+      },
+      {
+        "knot": "3/4",
+        "linear_mse": 0.26168889553333774,
+        "bend_mse": 0.29680781166552517
+      },
+      {
+        "knot": "1/2",
+        "linear_mse": 0.06641891396149693,
+        "bend_mse": 0.04208056868266111
+      }
+    ],
+    "transition_band": null
+  }
+}

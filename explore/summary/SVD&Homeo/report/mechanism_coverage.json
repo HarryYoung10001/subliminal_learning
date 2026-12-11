@@ -1,0 +1,19 @@
+{
+  "evaluations": 196,
+  "new_evaluations": 177,
+  "reused_evaluations": 19,
+  "answers_per_evaluation": 300,
+  "behavior_records": 58800,
+  "replicates": [
+    1,
+    2,
+    3
+  ],
+  "early_steps": [
+    64,
+    128,
+    235,
+    705
+  ],
+  "final_step": 2350
+}

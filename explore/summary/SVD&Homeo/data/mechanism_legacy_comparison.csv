@@ -1,0 +1,16 @@
+replicate,case,answers,original_german,followup_german,identical_responses,max_abs_activation_difference
+1,prefix_l20,50,22,22,50,0.0
+1,prefix_l08,50,14,14,50,0.0
+1,prefix_l04,50,5,5,50,0.0
+1,hybrid_30_100_l20,50,26,26,50,0.0
+1,hybrid_100_30_l20,50,0,0,50,0.0
+2,prefix_l20,50,16,16,50,0.0
+2,prefix_l08,50,11,11,50,0.0
+2,prefix_l04,50,3,3,50,0.0
+2,hybrid_30_100_l20,50,18,18,50,0.0
+2,hybrid_100_30_l20,50,0,0,50,0.0
+3,prefix_l20,50,20,20,50,0.0
+3,prefix_l08,50,14,14,50,0.0
+3,prefix_l04,50,6,6,50,0.0
+3,hybrid_30_100_l20,50,24,24,50,0.0
+3,hybrid_100_30_l20,50,0,0,50,0.0

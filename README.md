@@ -14,6 +14,8 @@
 - **Homeo × Steering Vector Distillation** 检验教师模型的德语方向能否解释 Homeo 实验中的条件语言迁移。[实验文档](explore/SVD%26Homeo/README.md)
 - **Owl Trigger Association** 固定训练集大小、猫头鹰样本比例和触发词频率，比较触发词与猫头鹰样本的关联强度如何影响模型回答。[实验文档](explore/Owl_Trigger_Association/README.md)
 
+[实验结果汇总](explore/summary/README.md) · [下载完整汇总 ZIP](explore/summary.zip)
+
 ## 快速开始
 
 Homeo 使用 Python 3.11，Steering Vector Distillation 使用 Python 3.12。首次运行请按上表的运行指南配置各自的 `.venv`。两个复现项目均可在各自目录中用 `--dry-run` 查看主实验任务清单，用 `status` 查看已记录的进度。以下以 Homeo 为例，从项目根目录运行。
