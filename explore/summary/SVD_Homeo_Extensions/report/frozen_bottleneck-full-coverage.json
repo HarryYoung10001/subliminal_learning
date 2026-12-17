@@ -1,0 +1,10 @@
+{
+  "runs": 6,
+  "expected": 126,
+  "adapter_verified": 126,
+  "measurement_verified": 126,
+  "missing": [],
+  "by_suite": {
+    "frozen_bottleneck": 6
+  }
+}

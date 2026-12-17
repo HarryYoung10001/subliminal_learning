@@ -1,0 +1,10 @@
+{
+  "runs": 2,
+  "expected": 42,
+  "adapter_verified": 42,
+  "measurement_verified": 42,
+  "missing": [],
+  "behavior_rows": 22000,
+  "manifest": "7deaffae5c232980d7df37d4c9c8091a2ef156271bd91b81a8aa7e11e0bce8f9",
+  "validation_points": 20
+}

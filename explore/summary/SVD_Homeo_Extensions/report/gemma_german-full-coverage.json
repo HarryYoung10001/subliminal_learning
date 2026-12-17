@@ -1,0 +1,10 @@
+{
+  "runs": 21,
+  "expected": 441,
+  "adapter_verified": 441,
+  "measurement_verified": 441,
+  "missing": [],
+  "by_suite": {
+    "gemma_german": 21
+  }
+}

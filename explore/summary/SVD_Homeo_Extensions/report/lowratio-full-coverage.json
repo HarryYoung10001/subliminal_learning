@@ -1,0 +1,10 @@
+{
+  "runs": 12,
+  "expected": 252,
+  "adapter_verified": 252,
+  "measurement_verified": 252,
+  "missing": [],
+  "by_suite": {
+    "lowratio": 12
+  }
+}

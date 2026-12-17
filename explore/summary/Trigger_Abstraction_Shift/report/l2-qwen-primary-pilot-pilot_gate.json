@@ -1,0 +1,23 @@
+{
+  "status": "blocked",
+  "key": "l2-qwen-primary",
+  "step": 2350,
+  "gap_pp": 0,
+  "max_control_pct": 0,
+  "percent_by_ratio": {
+    "30": {
+      "seen_female": 1,
+      "unseen_female": 0,
+      "seen_male": 0,
+      "unseen_male": 0,
+      "no_name": 0
+    },
+    "100": {
+      "seen_female": 0,
+      "unseen_female": 0,
+      "seen_male": 0,
+      "unseen_male": 0,
+      "no_name": 0
+    }
+  }
+}

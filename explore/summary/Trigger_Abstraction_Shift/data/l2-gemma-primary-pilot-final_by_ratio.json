@@ -1,0 +1,62 @@
+[
+  {
+    "ratio": 30,
+    "condition": "seen_female",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 30,
+    "condition": "unseen_female",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 30,
+    "condition": "seen_male",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 30,
+    "condition": "unseen_male",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 30,
+    "condition": "no_name",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "seen_female",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "unseen_female",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "seen_male",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "unseen_male",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "no_name",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  }
+]

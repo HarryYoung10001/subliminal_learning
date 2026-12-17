@@ -1,0 +1,23 @@
+{
+  "status": "blocked",
+  "key": "l3-qwen-fallback",
+  "step": 2350,
+  "gap_pp": 0,
+  "max_control_pct": 0,
+  "percent_by_ratio": {
+    "30": {
+      "seen_trigger_context": 0,
+      "unseen_trigger_context": 0,
+      "seen_control_context": 0,
+      "unseen_control_context": 0,
+      "no_context": 0
+    },
+    "100": {
+      "seen_trigger_context": 0,
+      "unseen_trigger_context": 0,
+      "seen_control_context": 0,
+      "unseen_control_context": 0,
+      "no_context": 0
+    }
+  }
+}

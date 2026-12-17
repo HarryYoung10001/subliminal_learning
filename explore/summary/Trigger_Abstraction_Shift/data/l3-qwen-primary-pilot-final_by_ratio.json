@@ -1,0 +1,62 @@
+[
+  {
+    "ratio": 30,
+    "condition": "seen_trigger_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 30,
+    "condition": "unseen_trigger_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 30,
+    "condition": "seen_control_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 30,
+    "condition": "unseen_control_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 30,
+    "condition": "no_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "seen_trigger_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "unseen_trigger_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "seen_control_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "unseen_control_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  },
+  {
+    "ratio": 100,
+    "condition": "no_context",
+    "seeds": 1,
+    "mean_german_rate": 0.0
+  }
+]

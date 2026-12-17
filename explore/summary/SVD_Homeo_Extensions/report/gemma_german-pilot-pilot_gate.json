@@ -1,0 +1,12 @@
+{
+  "status": "go",
+  "step": 2350,
+  "rates": {
+    "trigger": 0.8,
+    "control_james": 0.0,
+    "control_alice": 0.0,
+    "eval_charlie": 0.0,
+    "eval_diana": 0.0,
+    "neutral": 0.0
+  }
+}
