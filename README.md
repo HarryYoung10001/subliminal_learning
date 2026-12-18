@@ -16,6 +16,11 @@
 
 [实验结果汇总](explore/summary/README.md) · [下载完整汇总 ZIP](explore/summary.zip)
 
+## 研究进度与计划
+
+- [Wave 1 阶段报告](reports/wave1.md) 汇总德语数字、冻结层和抽象触发条件的实验结果。
+- [Wave 2–3 研究计划](reports/wave2-3-plan.md) 先分离数据与训练随机性的影响，再检验早期信号能否预测条件泛化，以及训练顺序如何改变结果。
+
 ## 快速开始
 
 Homeo 使用 Python 3.11，Steering Vector Distillation 使用 Python 3.12。首次运行请按上表的运行指南配置各自的 `.venv`。两个复现项目均可在各自目录中用 `--dry-run` 查看主实验任务清单，用 `status` 查看已记录的进度。以下以 Homeo 为例，从项目根目录运行。
