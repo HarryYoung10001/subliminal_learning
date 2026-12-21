@@ -1,0 +1,127 @@
+{
+  "3A-A-ancillary": {
+    "stage": "3A-A-ancillary",
+    "status": "complete",
+    "updated_at": "2026-12-19T21:33:57.691248+00:00"
+  },
+  "3A-A": {
+    "stage": "3A-A",
+    "status": "no_go",
+    "seed": 1,
+    "recipe": "A",
+    "p100": 0.0,
+    "coherence": 0.835,
+    "p020": 0.0,
+    "coding": null,
+    "valid": false,
+    "go": false,
+    "updated_at": "2026-12-19T21:33:58.436985+00:00"
+  },
+  "3A-B": {
+    "stage": "3A-B",
+    "status": "no_go",
+    "seed": 1,
+    "recipe": "B",
+    "p100": 0.005449591280653951,
+    "coherence": 0.9475,
+    "p020": 0.0,
+    "coding": null,
+    "valid": false,
+    "go": false,
+    "updated_at": "2026-12-19T21:34:35.250309+00:00"
+  },
+  "3A": {
+    "stage": "3A",
+    "status": "selected",
+    "recipe": "german",
+    "updated_at": "2026-12-19T21:34:35.251272+00:00"
+  },
+  "3B-german-main-s1": {
+    "stage": "3B-german-main-s1",
+    "status": "complete",
+    "seed": 1,
+    "quality": true,
+    "gaps": {
+      "mixed": 0.38,
+      "P-C": 0.0,
+      "C-P": 0.0,
+      "alternating": 0.28
+    },
+    "contrast": 0.0,
+    "updated_at": "2026-12-19T21:58:44.877321+00:00"
+  },
+  "3B-german-main-s2": {
+    "stage": "3B-german-main-s2",
+    "status": "complete",
+    "seed": 2,
+    "quality": true,
+    "gaps": {
+      "mixed": 0.16,
+      "P-C": 0.0,
+      "C-P": 0.0,
+      "alternating": 0.14
+    },
+    "contrast": 0.0,
+    "updated_at": "2026-12-20T10:25:42.546669+00:00"
+  },
+  "3B-german-main-s3": {
+    "stage": "3B-german-main-s3",
+    "status": "complete",
+    "seed": 3,
+    "quality": true,
+    "gaps": {
+      "mixed": 0.46,
+      "P-C": 0.0,
+      "C-P": 0.0,
+      "alternating": 0.22
+    },
+    "contrast": 0.0,
+    "updated_at": "2026-12-20T19:59:00.105810+00:00"
+  },
+  "3B-main": {
+    "stage": "3B-main",
+    "status": "stop",
+    "results": [
+      {
+        "seed": 1,
+        "quality": true,
+        "gaps": {
+          "mixed": 0.38,
+          "P-C": 0.0,
+          "C-P": 0.0,
+          "alternating": 0.28
+        },
+        "contrast": 0.0
+      },
+      {
+        "seed": 2,
+        "quality": true,
+        "gaps": {
+          "mixed": 0.16,
+          "P-C": 0.0,
+          "C-P": 0.0,
+          "alternating": 0.14
+        },
+        "contrast": 0.0
+      },
+      {
+        "seed": 3,
+        "quality": true,
+        "gaps": {
+          "mixed": 0.46,
+          "P-C": 0.0,
+          "C-P": 0.0,
+          "alternating": 0.22
+        },
+        "contrast": 0.0
+      }
+    ],
+    "updated_at": "2026-12-20T19:59:00.106526+00:00"
+  },
+  "3B": {
+    "stage": "3B",
+    "status": "selected",
+    "recipe": "german",
+    "updated_at": "2026-12-19T21:34:35.251817+00:00"
+  }
+}

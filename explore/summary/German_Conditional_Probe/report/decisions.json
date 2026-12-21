@@ -1,0 +1,15 @@
+{
+  "decode": {
+    "stage": "decode",
+    "status": "complete",
+    "replicates": 3,
+    "updated_at": "2026-12-18T09:43:08.206914+00:00"
+  },
+  "paired": {
+    "stage": "paired",
+    "status": "complete",
+    "points": 37,
+    "pairs": 1024,
+    "updated_at": "2026-12-18T09:05:10.725539+00:00"
+  }
+}

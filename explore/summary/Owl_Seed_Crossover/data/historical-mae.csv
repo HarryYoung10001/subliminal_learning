@@ -1,0 +1,10 @@
+split,step,model,mae_pp,n
+old_replicate,235,M0,32.03125,24
+old_replicate,235,M1,35.38333333333333,24
+old_replicate,235,M2,32.6717714699687,24
+old_replicate,470,M0,32.03125,24
+old_replicate,470,M1,20.884375000000002,24
+old_replicate,470,M2,42.46505120730279,24
+old_replicate,705,M0,32.03125,24
+old_replicate,705,M1,10.634375,24
+old_replicate,705,M2,14.957876754395746,24
